@@ -2,9 +2,6 @@
 
 A premium, fully-featured React/Next.js web application for managing competitive programming contests. Built as a companion to the **CodeChef Contest Control Center Backend**, this UI provides real-time monitoring of contests, participants, submissions, leaderboards (including Freeze Mode), analytics, and a complete audit log.
 
-**Design Reference:** Inspired by the [Saasyfy by Rediant Templates](https://saasyfy.webflow.io/) Webflow template — dark glassmorphism aesthetic, neon violet/cyan accents, smooth micro-animations.
-
----
 
 ## ⚡ Quick Start (2 Minutes — No Backend Needed!)
 
